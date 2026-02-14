@@ -1,0 +1,12 @@
+[project]
+name = "mcp-stdio-to-http"
+version = "0.1.0"
+description = "HTTP bridge for stdio-based MCP servers"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.9.0",
+]
+
+[project.scripts]
+mcp-stdio-to-http = "mcp_server:main"
